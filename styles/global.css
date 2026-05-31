@@ -31,6 +31,7 @@
 }
 
 body{
+  color: var(--text-body);
   overflow: hidden;
   background-color: var(--shape-background);
 }

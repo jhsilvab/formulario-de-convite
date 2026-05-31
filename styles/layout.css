@@ -40,8 +40,8 @@ aside {
   }
   }
   & .aside-container{
-    max-width: 30rem;
-
+    max-width: 25rem;
+    
     & > img{
       margin-top: 2rem;
       height: 45rem;
@@ -55,10 +55,29 @@ main{
   overflow: auto;
   padding: 5rem;
 
- 
+ & .main-container{
+  max-width: 51.25rem;
+  margin-top: 5rem;
+  
+  
+ & .about{
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: 1.5rem;
+  & img{
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+  & span{
+    font: 600 1.125rem var(--font-family-heading);
+    color: var(--text-heading);
+    }
+}
+ }
 
   & h1{
-    font: 600 1.75rem var( --font-family-heading);
+    font: 600 1.75rem var(--font-family-heading);
     color: var(--text-heading);
   }
 }
