@@ -1,3 +1,64 @@
-aside{
-  padding: 1rem;
+#app{
+  display: grid;
+  grid-template-columns: 31.25% 68.75%;
+
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+aside {
+  align-items: center;
+  padding: 1rem 1.5rem;
+  
+  header{
+    position: absolute;
+    width: 21rem;
+    height: 9rem;
+    margin-left: 1rem;
+    gap: 1rem;
+    top: 5rem;
+    left: 2.5rem;
+    & img{
+      
+      width: 2.8rem;
+      height: 3rem;
+      
+    } 
+    & h1{
+    font: 600 2.5rem var(--font-family-logo);
+    color: #FF598B;
+    
+    margin-top: 1rem;
+  }
+
+  & h2{
+    font: 400 1rem var(--font-family-body);
+    color: var(--text-heading);
+    margin-top: 0.24rem;
+    
+  }
+  }
+  & .aside-container{
+    max-width: 30rem;
+
+    & > img{
+      margin-top: 2rem;
+      height: 45rem;
+      width: 25rem;
+      border-radius: 0.75rem;
+    }
+  }
+}
+
+main{
+  overflow: auto;
+  padding: 5rem;
+
+ 
+
+  & h1{
+    font: 600 1.75rem var( --font-family-heading);
+    color: var(--text-heading);
+  }
 }
