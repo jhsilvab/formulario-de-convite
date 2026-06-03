@@ -1,0 +1,8 @@
+button{
+  border: 1 pix solid var(--input-base);
+  font: 400 0.875rem var(--font-family-body);;
+
+  & span .label-tipo{
+    font: 400 0.875rem var(--font-family-body);;
+  }
+}

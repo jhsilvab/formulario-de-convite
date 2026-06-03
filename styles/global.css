@@ -40,3 +40,17 @@ img{
   max-width: 100%;
   height: auto;
 }
+
+/* Nova regra para colocar Início e Fim lado a lado */
+.flex-row {
+    display: flex;
+    gap: 1.25rem;
+    width: 100%;
+    margin-bottom: 1.5rem; /* Ajuste o espaçamento inferior se necessário */
+}
+
+.flex-row .input-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}

@@ -1,3 +1,4 @@
+@import url(button.css);
 input, textarea, select{
   appearance: none;
   width: 100%;
@@ -17,12 +18,26 @@ label{
   margin-bottom: .30rem;
 }
 button{
-  background-color: ;
+  background-color: var(--input-base);
+  font: 400 0.875rem var(--font-family-body);
+  color: var(--text-body);
 }
 input:focus,
 button:focus,
-textarea:focus{
- outline: none; 
+textarea:focus,
+input[type="datetime-local"]:focus-within{
+
+  outline: none; 
   border: 1px solid var(--brand-light);
-  
+}
+
+input[type="datetime-local"]{
+ font: 400 0.875rem var(--font-family-body);
+  text-transform: uppercase;
+  color: var(--input-placeholder);
+}
+
+textarea{
+  resize: none;
+  height: 8.5rem;
 }

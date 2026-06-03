@@ -1,9 +1,12 @@
 #app{
   display: grid;
-  grid-template-columns: 31.25% 68.75%;
+  grid-template-columns: 31.25% 68%;
 
   height: 100vh;
   overflow: hidden;
+  ::-webkit-scrollbar{
+    display: none;
+  }
 }
 
 
@@ -54,8 +57,20 @@ aside {
 main{
   overflow: auto;
   padding: 5rem;
+  background-color: var(--shape-body);
+  margin: 1rem;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 
- 
+  & .content-wrapper{
+    max-width: 35rem;
+    margin: 0 auto;
+    width: 100%;
+  }
   & h1{
     font: 600 1.75rem var(--font-family-heading);
     color: var(--text-heading);

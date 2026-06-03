@@ -25,68 +25,63 @@
     <img src="assets/Background.png" alt="imagem de fundo de bolo">
   </div>
   </aside>
-
-  <main>
-    <h1>Crie seu convite</h1> 
-
-   
-  
-    <form ac method="post" enctype="multipart/form-data">
-      <fieldset class="party-info">
-        <legend>
-          <img src="assets/icons/calendar.svg" alt="">
-          Sobre o evento
-        </legend>
+<main>
+    <div class="content-wrapper">
         
-        <div class="input-wrapper">
-          <label for="fullname">Título</label>
-          <input 
-          id="fullname" 
-          name="fullname" 
-          type="text"
-          placeholder="Nome do evento">
-        </div>
+        <h1>Crie seu convite</h1>
 
-        <div class="input-wrapper">
-          <label for="">Início</label>
-          <input id="start-date" name="start-date" type="datetime-local">
+        <form method="post" enctype="multipart/form-data">
+            <fieldset class="party-info">
+                <legend>
+                    <img src="assets/icons/calendar.svg" alt="">
+                    Sobre o evento
+                </legend>
 
-          <label for="">Fim</label>
-          <input id="end-date" name="end-date" type="datetime-local">
-        </div>
+                <div class="input-wrapper">
+                    <label for="fullname">Título</label>
+                    <input id="fullname" name="fullname" type="text" placeholder="Nome do evento">
+                </div>
 
-        <div class="button-wrapper">
-          <label for="type">Tipo</label>
-          <button type="button" class="btn-option activate" onclick="alternaropcao(this)">
-            <img src="assets/icons/building-placeholder.svg" alt="imagem de predio">
-            Presencial
-          </button>
-         
-          <button type="button" class="btn-option activate" onclick="alternaropcao(this)">
-            <img src="assets/icons/camera-placeholder.svg" alt="imagem de camera">
-            Online
-          </button>
-        </div>
+                <div class="flex-row">
+                    <div class="input-wrapper">
+                        <label for="start-date">Início</label>
+                        <input id="start-date" name="start-date" type="datetime-local">
+                    </div>
 
+                    <div class="input-wrapper">
+                        <label for="end-date">Fim</label>
+                        <input id="end-date" name="end-date" type="datetime-local">
+                    </div>
+                </div>
 
-        <div class="input-wrapper">
-          <label for="party-loc">Local</label>
-          <input name="local" id="local" type="url"
-          placeholder="Link ou endereço">
-        </div>
+              <div class="flex-row">
+                <div class="flex-type-container">
+                    <label for="type">Tipo</label>
+                    <div class="grupo-botoes">
+                        <button type="button" class="btn-opcao active" onclick="alternarOpcao(this)">
+                            Presencial
+                        </button>
+                        <button type="button" class="btn-opcao" onclick="alternarOpcao(this)">
+                            Online
+                        </button>
+                    </div>
+                </div>
 
-        <div class="text-wrapper">
-          <label for="description">Descrição</label>
-          <textarea 
-          name="description" 
-          id="description" cols="30" 
-          rows="10"
-          placeholder="Escreva sobre os detalhes do evento"></textarea>
-        </div>
+                <div class="input-wrapper">
+                    <label for="party-loc">Local</label>
+                    <input name="local" id="party-loc" type="url" placeholder="Link ou endereço">
+                </div>
+  </div> 
+                <div class="input-wrapper">
+                    <label for="description">Descrição</label>
+                    <textarea name="description" id="description" cols="30" rows="10" placeholder="Escreva sobre os detalhes do evento"></textarea>
+                </div>
 
-        
-      </fieldset>
-    </form>
+            </fieldset>
+        </form>
+
+    </div> </main>
+  </div>
   </div>
   </main>
 </div>
