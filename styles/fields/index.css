@@ -26,9 +26,8 @@ input:focus,
 button:focus,
 textarea:focus,
 input[type="datetime-local"]:focus-within{
-
-  outline: none; 
-  border: 1px solid var(--brand-light);
+  transition: 0.5s;
+  outline: 1px solid var(--brand-light);
 }
 
 input[type="datetime-local"]{

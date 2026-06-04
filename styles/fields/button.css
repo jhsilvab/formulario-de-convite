@@ -1,8 +1,43 @@
 button{
   border: 1 pix solid var(--input-base);
-  font: 400 0.875rem var(--font-family-body);;
+  font: 400 0.875rem var(--font-family-body);
 
-  & span .label-tipo{
-    font: 400 0.875rem var(--font-family-body);;
+  
+}
+.flex-type-container{
+    background-color: var(--shape-backgorund);
+    padding: 1.2rem;
+    display: inline-block;
+    
+}
+.grupo-botoes{
+      
+      background-color: var(--input-base);
+      border: 1px solid var(--shape-button);
+      border-radius: 0.5rem;
+      padding: 0.25rem;
+}
+  
+
+.btn-opcao{
+  
+  
+  gap: 0.5rem;
+  background: transparent;
+  border: none;
+  color: var(--text-body);
+  padding: 0.625rem 1.25rem;
+  cursor: pointer;
+  border-radius: 0.4rem;
+  transition: all 0.2 ease;
+  flex: 1;
+  & > img{
+    width: 1rem;
+    height: 1rem;
   }
 }
+
+.btn-opcao .active{
+  background-color: var(--shape-hover);
+}
+
