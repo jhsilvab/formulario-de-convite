@@ -54,30 +54,28 @@
                     </div>
                 </div>
 
-              <div class="flex-row">
-                <div class="flex-type-container">
-                    <label for="type">Tipo</label>
-                    <div class="grupo-botoes">
-                        
-                        <button 
-                        type="button" class="btn-opcao active" onclick="alternarOpcao(this)">
-                            <img src="assets/icons/building-placeholder.svg" alt="icone de predio">
-                            Presencial
-                        </button>
-                        
-                        <button
-                         
-                        type="button" class="btn-opcao" onclick="alternarOpcao(this)">
-                            <img src="assets/icons/camera-placeholder.svg" alt="icone de predio">Online
-                        </button>
-                    </div>
-                </div>
+             <div class="linha-form">
 
-                <div class="input-wrapper">
-                    <label for="party-loc">Local</label>
-                    <input name="local" id="party-loc" type="url" placeholder="Link ou endereço">
-                </div>
-  </div> 
+  <div class="grupo-campo">
+    <span class="label-form">Tipo</span>
+    <div class="seletor-botoes">
+      <button type="button" class="btn-opcao active">
+        <img src="assets/icons/building-placeholder.svg" alt="">
+        Presencial
+      </button>
+      <button type="button" class="btn-opcao">
+        <img src="assets/icons/camera-placeholder.svg" alt="">
+        Online
+      </button>
+    </div>
+  </div>
+
+  <div class="grupo-campo">
+    <label class="label-form" for="local">Local</label>
+    <input type="text" id="local" placeholder="Link ou endereço">
+  </div>
+
+</div>
                 <div class="input-wrapper">
                     <label for="description">Descrição</label>
                     <textarea name="description" id="description" cols="30" rows="10" placeholder="Escreva sobre os detalhes do evento"></textarea>

@@ -1,43 +1,58 @@
-button{
-  border: 1 pix solid var(--input-base);
-  font: 400 0.875rem var(--font-family-body);
 
-  
+/* Container que junta o Tipo e o Local na mesma linha */
+.linha-form {
+  display: flex;
+  gap: 1rem; /* Mesma distância que você usou na linha de Início e Fim */
+  width: 100%; /* Ocupa a largura total do formulário */
+  margin-bottom: 20px;
 }
-.flex-type-container{
-    background-color: var(--shape-backgorund);
-    padding: 1.2rem;
-    display: inline-block;
-    
-}
-.grupo-botoes{
-      
-      background-color: var(--input-base);
-      border: 1px solid var(--shape-button);
-      border-radius: 0.5rem;
-      padding: 0.25rem;
-}
-  
 
-.btn-opcao{
-  
-  
-  gap: 0.5rem;
+/* Faz cada bloco (Tipo e Local) ocupar exatamente metade da linha (50%) */
+.grupo-campo {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+}
+
+/* O SEU BOTÃO: Configuração para ele preencher o espaço alinhado */
+.seletor-botoes {
+  display: flex; /* Transforma em flex interno */
+  width: 100%; /* Força o botão a ocupar o alinhamento total da coluna dele */
+  height: 48px; /* Mesma altura que está o input de Local */
+  background-color: var(--input-base); /* Cor de fundo idêntica ao seu print */
+  border: 1px solid var(--input-stroke);
+  border-radius: 0.5rem;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+/* Os botões de dentro se dividem igualmente */
+.btn-opcao {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   background: transparent;
   border: none;
   color: var(--text-body);
-  padding: 0.625rem 1.25rem;
   cursor: pointer;
-  border-radius: 0.4rem;
-  transition: all 0.2 ease;
-  flex: 1;
-  & > img{
-    width: 1rem;
-    height: 1rem;
-  }
+  border-radius: .3rem;
 }
 
-.btn-opcao .active{
-  background-color: var(--shape-hover);
+/* Quando estiver ativo */
+
+
+/* Estilo padrão das labels para sumir com o desalinhamento */
+.label-form {
+  font-family: var(--font-family-body);
+  color: var(--text-body);
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: block;
 }
 
+button:focus-within{
+  transition: 0.5s;
+  outline: 1px solid var(--brand-light);
+}
