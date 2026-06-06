@@ -17,10 +17,13 @@ legend{
   display: flex;
   align-items: center;
   gap: .75rem;
+  
   margin-bottom: 1.5rem;
   & img{
       width: 1.5rem;
       height: 1.5rem;
     }
+    &:nth-child{
+  padding-top: 3rem;
+    }
 }
-

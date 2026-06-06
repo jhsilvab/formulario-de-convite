@@ -1,43 +1,6 @@
+@import url(input.css);
 @import url(button.css);
-input, textarea, select{
-  appearance: none;
-  width: 100%;
-  border-radius: .5rem;
-  border: 1px solid var(--input-stroke);
-  background-color: var(--input-base);
+@import url(radio.css);
 
-  padding: .75rem 1rem;
-  font: 400 1rem var(--font-family-body);
-}
 
-label{
-  font: 400 0.875rem var(--font-family-body);
-  color: var(--text-body);
-
-  display: block;
-  margin-bottom: .30rem;
-}
-button{
-  background-color: var(--input-base);
-  font: 400 0.875rem var(--font-family-body);
-  color: var(--text-body);
-}
-input:focus,
-button:focus,
-textarea:focus,
-input[type="datetime-local"]:focus-within{
-  transition: 0.5s;
-  outline: 1px solid var(--brand-light);
-}
-
-input[type="datetime-local"]{
- font: 400 0.875rem var(--font-family-body);
-  text-transform: uppercase;
-  color: var(--input-placeholder);
-}
-
-textarea{
-  resize: none;
-  height: 8.5rem;
-}
 
