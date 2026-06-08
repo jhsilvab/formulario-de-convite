@@ -1,0 +1,35 @@
+legend.legend-personalizacao {
+  padding-top: 3rem;
+}
+
+.color-picker {
+  display: flex;
+  gap: 2rem;
+}
+
+.color-option input[type="radio"] {
+  display: none; /* esconde o radio original */
+}
+
+.color-option span {
+  margin-top: 1rem;
+  margin-bottom: 1.75rem;
+  display: block;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s;
+  outline: .5rem solid var(--shape-button);
+}
+
+.color-option span:hover {
+  transform: scale(1.1);
+}
+
+/* borda azul no item selecionado */
+.color-option input[type="radio"]:checked + span {
+  outline: 2px solid #38BDF8;
+  outline-offset: 3px;
+}
+
