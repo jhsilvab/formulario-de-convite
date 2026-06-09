@@ -1,0 +1,60 @@
+#switch{
+  position: relative;
+  width: 4rem;
+ 
+  margin:0.25rem;
+
+button{
+  width: 1.75rem;
+  height: 1.75rem;
+  background-color: var(--input-stroke);
+  border: 1px solid var(--input-stroke);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 2px;
+  z-index: 1;
+  animation: slide-back 0.2s;
+      /*
+       O que mudou:
+      position: relative no span → faz o absolute do botão se posicionar em relação a ele
+      top: 50% + transform: translateY(-50%) → centraliza o botão verticalmente no trilho
+      left: 2px → pequena margem da borda esquerda para o estado "desligado"
+      &:hover com : → corrigido o seletor que estava sem os dois pontos  
+      */
+}
+  span{
+    position: relative;
+    display: block;
+    width: 4rem;
+    height: 2rem;
+    background: var(--input-base);
+    border: 1px solid var(--input-stroke);
+    backdrop-filter: blur(4px);
+    border-radius: 9999px;
+    position: relative;
+    flex-shrink: 0;
+     /*
+      O flex-shrink: 0 no span é o que vai impedir ele de encolher e sobrepor o texto. 
+      */
+    & hover{
+    outline: 1px solid var(--brand-light);
+  }
+}
+
+}
+
+
+.party-style{
+  margin-top: 1.75rem;
+}
+#switch p {
+  font: .875rem var(--font-family-body);
+  
+}
+.toggle-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}

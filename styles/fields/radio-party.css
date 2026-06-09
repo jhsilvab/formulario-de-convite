@@ -1,0 +1,41 @@
+label + .radio-wrapper{
+  margin-top: 1rem;
+}
+.radio-wrapper{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+  gap: 0.5rem;
+  
+}
+.radio-inner{
+  
+  border: 1px solid var(--input-stroke);
+  border-radius: .5rem;
+  background-color: var(--shape-button);
+  display: grid;
+  justify-items: center;
+  gap: .5rem;
+
+  padding: .25rem;
+
+  position: relative;
+  & > img{
+    max-height: 4rem;
+    height: 100%;
+    border-radius: .25rem;
+  }
+
+  & input,
+  & input:focus,
+  & input:hover {
+    all: unset;
+    position: absolute;
+    inset: 0;
+  }
+
+
+  &:hover, &:focus-within {
+    border: 1px solid var(--brand-light);
+    cursor: pointer;
+  }
+}
