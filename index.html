@@ -201,35 +201,37 @@
             </div>
           </div> 
 
-          <div class="input-wrapper">
-            <div class="form-row">
-              <label class="party-style">Estilo</label>
+   <div class="linha-form-2">
 
-            <div id="switch" class="toggle-wrapper" onclick="toggleMode()">
-            <button type="button"></button>
-            <span></span>
-            <p>Escuro</p>
-          </div>
+  <div class="toggle-button">
+    <label class="party-style">Estilo</label>
+    <div id="switch" class="toggle-wrapper" onclick="toggleMode()">
+      <button type="button"></button>
+      <span></span>
+      <p>Escuro</p>
+    </div>
+  </div>
 
-   <div class="input-wrapper">
-     
-            <label>Foto de capa</label>
-         
-          <div class="dropzone">
-            <img src="assets/icons/upload.svg" alt="icone de upload">
-            <input type="file" name="thumbnail" id="thumbnail">
-          Selecionar
-          
-          </div>
-         <span class="none">Nenhum arquivo selecionado</span>
-        </div>  
-          
+  <div class="drop-file">
+    <label class="party-style">Foto de capa</label>
+    <div class="drop-file-row">
+      <label class="dropzone" for="thumbnail">
+        <img src="assets/icons/upload.svg" alt="icone de upload">
+        Selecionar
+      </label>
+      <input type="file" name="thumbnail" id="thumbnail">
+      <span class="none">Nenhum arquivo selecionado</span>
+    </div>
+  </div>
+
 </div>
-</div>        
       
   </fieldset>
 <fieldset>
-  <legend>Dados para contato</legend>
+  <legend>
+    <img src="" alt="">
+    Dados para contato
+  </legend>
   <div class="input-wrapper">
     <label for="name">Nome</label>
     <input type="text" id="name" class="name"
