@@ -229,13 +229,29 @@
   </fieldset>
 <fieldset>
   <legend>
-    <img src="" alt="">
+    <img src="assets/icons/contact.svg" alt="logo contato">
     Dados para contato
   </legend>
   <div class="input-wrapper">
     <label for="name">Nome</label>
     <input type="text" id="name" class="name"
     placeholder="Nome completo">
+    <div class="error">
+      <img src="assets/icons/error.svg" alt="erro icon">
+      <span class="text-error">Campo obrigatório</span>
+    </div>
+  </div>
+
+  <div class="input-wrapper">
+    <div class="linha-form">
+      <label for="e-mail">E-mail
+      <input type="email" 
+      id="e-mail" 
+       name="e-mail"   
+      placeholder="exemplo@email.com"></label>
+<label for="numero">Telefone
+      <input type="number" name="numero" id="numero" placeholder="(99) 99999-9999 "></label>
+    </div>
   </div>
 </fieldset>
 </form>

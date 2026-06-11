@@ -40,5 +40,13 @@ textarea{
   height: 8.5rem;
 }
 
+input {
+  &:disabled{
 
+  }
+ 
+  &:invalid{
+    border: 0.125rem solid var(--danger);
+  }
+}
 
