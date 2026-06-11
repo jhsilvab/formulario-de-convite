@@ -54,3 +54,30 @@ button:focus-within{
   transition: 0.5s;
   outline: 1px solid var(--brand-light);
 }
+
+ .btn-primary{
+  all: unset;
+  font-weight: 500;
+  border-radius: .5rem;
+  display: flex;
+  align-items: center;
+  padding: .75rem 1.5rem;
+  cursor: pointer;
+  
+  font: 1rem var(--font-family-heading);
+  color: var(--text-heading);
+  
+  color: white;
+  background-color: var(--brand-dark);
+
+  gap: .75rem;
+ 
+}
+
+
+.action-wrapper{
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 3rem;
+  
+}
