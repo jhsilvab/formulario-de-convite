@@ -41,12 +41,21 @@ textarea{
 }
 
 input {
-  &:disabled{
-
-  }
- 
-  &:invalid{
+  &:invalid {
     border: 0.125rem solid var(--danger);
+    
+  }
+
+  &[required] + .error {
+    display: flex;
+    align-items: center;
+    gap: .25rem;
+
+
+    font: .75rem var(--font-family-body);
+    color: var(--danger);
+
+    margin-top: .25rem;
   }
 }
 

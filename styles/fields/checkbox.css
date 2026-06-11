@@ -1,0 +1,47 @@
+.checkbox-row {
+  position: relative;
+  /*o absolute fica contido em cada linha */
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+
+  & [type=checkbox] {
+    all: unset;
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+  }
+
+  .checkbox-image {
+    flex: 0 0 1.5rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    background-image: url(../../assets/icons/checkbox-placeholder.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  &:has(:checked) .checkbox-image {
+    background-image: url(../../assets/icons/checkbox-checked.svg);
+  }
+}
+
+
+.terms-wrapper{
+  margin-top: 3rem;
+ 
+  align-items: center;
+ 
+  & strong{
+    font-weight: 500;
+    color: var(--brand-mid);
+  }
+}
+
+
+.checkbox-wrapper {
+   display: grid;
+    gap: .75rem;
+
+  
+}

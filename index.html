@@ -227,7 +227,7 @@
 </div>
       
   </fieldset>
-<fieldset>
+<fieldset class="contacts">
   <legend>
     <img src="assets/icons/contact.svg" alt="logo contato">
     Dados para contato
@@ -235,10 +235,11 @@
   <div class="input-wrapper">
     <label for="name">Nome</label>
     <input type="text" id="name" class="name"
-    placeholder="Nome completo">
+    placeholder="Nome completo"
+    required>
     <div class="error">
       <img src="assets/icons/error.svg" alt="erro icon">
-      <span class="text-error">Campo obrigatório</span>
+      <span>Campo obrigatório</span>
     </div>
   </div>
 
@@ -248,19 +249,56 @@
       <input type="email" 
       id="e-mail" 
        name="e-mail"   
-      placeholder="exemplo@email.com"></label>
+      placeholder="exemplo@email.com"
+      ></label>
 <label for="numero">Telefone
-      <input type="number" name="numero" id="numero" placeholder="(99) 99999-9999 "></label>
+      <input type="text" name="numero" id="numero" placeholder="(99) 99999-9999 "></label>
     </div>
   </div>
 </fieldset>
+
+
+<div class="terms-wrapper input-wrapper checkbox-wrapper">
+ <div class="checkbox-row">
+  <div class="checkbox-image"></div>
+  <input type="checkbox" name="terms" id="terms">
+
+  <label for="terms">
+    Li e concordo com os <strong>Termos e Condições</strong> e com a <strong>Política de Privacidade</strong>
+  </label>
+</div>
+<div class="checkbox-row">
+  <div class="checkbox-image"></div>
+  <input type="checkbox" name="newsletter" id="newsletter">
+
+  <label for="newsletter">
+    Aceito receber atualizações e promoções por e-mail
+  </label>
+</div>
+
+<div class="checkbox-row">
+  <div class="checkbox-image"></div>
+  <input type="checkbox" name="updates" id="updates">
+
+  <label for="updates">
+    Aceito receber atualizações e promoções por SMS
+  </label>
+</div>
+
+</div>
+
+  <div class="action-wrapper">
+    <button class="btn-primary" type="submit">
+      <img src="" alt="">
+      Gerar convite
+    </button>
+  </div>
 </form>
 
-    </div> 
-
-  </div>
-  </div>
-  </main>
+</div> 
+</div>
+</div>
+ </main>
 </div>
 </body>
 </html>
